@@ -1,80 +1,68 @@
-# Privacy Policy for Swift Selection Search
+# Privacy Policy: Swift Selection Search
 
-**Last Updated: January 1, 2026**
+**Last update: November 26, 2026**
 
-This Privacy Policy describes how the Swift Selection Search browser extension ("we," "us," or "our") collects, uses, and handles information. By using this extension, you agree to the terms of this Privacy Policy.
+This policy tells you how the Swift Selection Search extension for Google Chrome ("the extension") uses data.
 
-## Information We Collect
+## Summary
 
-### Text Selections
-- When you select text on web pages, the extension temporarily captures the selected text to enable search functionality.
-- This data is not stored permanently; it is used only to construct search URLs and is discarded immediately after use.
+- The extension does not collect personal data.
+- The extension does not use analytics, tracking, cookies, or advertisements.
+- The developer does not receive data from the extension.
+- Your settings stay in your browser.
 
-### User Settings
-- The extension stores your preferences, including:
-  - Enabled/disabled state of the extension
-  - List of configured search engines and their settings
-  - Options for auto-copying text to clipboard
-  - Popup and context menu preferences
-- These settings are stored locally in your browser's storage (chrome.storage.sync) and may be synced across your devices if you have Chrome sync enabled.
+## Data that the extension uses
 
-### Technical Data
-- The extension does not collect any personally identifiable information, browsing history, or analytics data.
-- No cookies, tracking pixels, or similar technologies are used.
+### Selected text
 
-## How We Use Information
+When you select text on a web page, the content script reads the selected text. The extension uses this text only to make a search URL. The extension does not keep the text.
 
-- **Text Selections**: Used solely to perform searches on your selected search engines when you click search icons or use context menus.
-- **User Settings**: Used to customize the extension's behavior according to your preferences.
-- We do not use any collected information for advertising, marketing, or any other purposes beyond providing the extension's core functionality.
+When you click a search engine icon or a menu item, the extension opens a new tab with the search URL. This sends the selected text to that search engine. The privacy policy of that search engine applies to this search.
 
-## Data Storage
+### Settings
 
-- All data is stored locally on your device using Chrome's storage API.
-- Settings are stored in `chrome.storage.sync`, which means they may be synced across your Chrome installations if you have sync enabled.
-- No data is transmitted to our servers or any external services except when you initiate a search.
+The extension saves your settings in `chrome.storage.local` on your computer. The settings are:
 
-## Data Sharing and Disclosure
+- Your search engines, their URLs, and their icon URLs.
+- Your groups and group colors.
+- The on and off options of the extension.
 
-- We do not share, sell, or rent any personal information to third parties.
-- The extension does not transmit data to us or any other entity.
-- When you perform a search, the selected text is sent directly to the search engine you choose (e.g., Google, Bing, DuckDuckGo) as part of the URL. This is subject to that search engine's own privacy policy.
+The options page has a **Push to Chrome Sync** button and a **Pull from Chrome Sync** button. When you click one of these buttons, the extension copies your settings to or from `chrome.storage.sync`. Chrome then syncs the settings with your Google account. The extension does this only when you click the button.
 
-## Third-Party Services
+The **Export to File** button saves your settings to a file on your computer. The extension does not send this file anywhere.
 
-- The extension integrates with various search engines. When you use the extension to search:
-  - Your search query is sent to the selected search engine.
-  - The search engine's privacy policy applies to any data collection or processing they perform.
-- We are not responsible for the privacy practices of these third-party search engines.
-- The extension fetches favicons from search engine domains to display icons, but this does not involve transmitting personal data.
+### Search engine icons
 
-## Your Rights and Choices
+The extension shows an icon for each search engine. To get the icon, your browser loads the icon file from the website of the search engine, for example `https://www.google.com/favicon.ico`. This request does not include your selected text.
 
-- **Disable the Extension**: You can disable or remove the extension at any time through your browser's extension manager.
-- **Clear Data**: You can clear stored settings by resetting the extension or clearing browser data.
-- **Control Settings**: Use the extension's options page to configure which features are enabled and which search engines to use.
-- **Browser Controls**: Your browser provides additional controls over extension permissions and data storage.
+## Permissions
 
-## Children's Privacy
+| Permission | Why the extension uses it |
+| --- | --- |
+| Access to all websites (`<all_urls>`) | The content script shows the search bar when you select text on a web page. The script reads only the selected text. |
+| `storage` | The extension saves your settings. |
+| `contextMenus` | The extension adds a "Search for" item to the right-click menu. |
+| `clipboardWrite` | The Auto-copy option copies the selected text to the clipboard. This option is off by default. |
 
-This extension is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.
+## Data sharing
 
-## Changes to This Privacy Policy
+The developer does not sell, rent, or share data. The developer does not get data from the extension.
 
-We may update this Privacy Policy from time to time. We will notify users of any material changes by updating the "Last Updated" date at the top of this policy and, if appropriate, providing additional notice through the extension or our repository.
+## Children
 
-## Contact Us
+The extension does not collect data from any person, including children.
 
-If you have any questions about this Privacy Policy or our practices, please contact us.
+## Your choices
 
-## Compliance
+- Turn off the search bar, the right-click menu, or a group on the options page.
+- Remove your settings: remove the extension, or clear the extension data in Chrome.
+- Remove the extension at any time on the `chrome://extensions` page.
 
-This extension is designed to comply with applicable privacy laws, including:
-- General Data Protection Regulation (GDPR) for EU users
-- California Consumer Privacy Act (CCPA) for California residents
-- Other relevant privacy regulations
+## Changes to this policy
 
+If this policy changes, the developer will update this page and the "Last update" date.
 
----
+## Contact
 
-This privacy policy applies only to the Swift Selection Search browser extension and does not apply to any other products or services.
+Ask a question or report a problem on GitHub:
+https://github.com/NurvX/SwiftSelectionSearch/issues

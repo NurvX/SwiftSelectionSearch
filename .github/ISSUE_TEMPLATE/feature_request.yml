@@ -1,0 +1,14 @@
+name: Feature request
+description: Ask for a new function.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you want the extension to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is this function useful to you?

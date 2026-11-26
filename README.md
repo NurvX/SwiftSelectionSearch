@@ -1,77 +1,51 @@
+# Swift Selection Search for Chrome
 
-# Swift Selection Search
+Search selected text in one click.
 
-A browser extension that automatically displays search engine icons when you select text, allowing for quick and convenient searches across multiple engines.
+Select text on a web page. A small bar with search engine icons appears above the text. Click an icon to search for the text. The results open in a new tab.
 
-## Features
+**[Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/hkdnoaemeocbcffhmcapdagmijgfkbnk)**
 
-- **Text Selection Detection**: Automatically shows search icons when text is selected on any webpage
-- **Multiple Search Engines**: Quick access to popular search engines like Google, Bing, DuckDuckGo, etc.
-- **Customizable Options**: Configure which search engines to display and their order
-  - Per-engine pop-up and context menu toggles
-  - Global disable options for all pop-ups and context menus
-- **Clipboard Integration**: Copy selected text to clipboard for easy pasting
-- **Context Menu Support**: Right-click selected text to access search engines via context menu
-- **Import/Export Settings**: Backup and restore your search engine configurations
-- **Manifest V3 Compatible**: Built with the latest Chrome extension standards for better performance and security
+## Main functions
 
-## Installation
+- **Selection bar:** Select text, then click an icon to search.
+- **Right-click menu:** Search from the context menu. Your engines show in groups.
+- **Groups:** Put your engines in groups, for example Research, Shopping, or Developer. Give each group a color.
+- **Search with a full group:** Click a group name. Each engine in the group opens in a new tab.
+- **Your own engines:** Add a search engine that has a search URL. Use `%s` for the selected text.
+- **Show or hide:** Set each engine to show in the bar, in the menu, or in both.
+- **Auto-copy:** Copy the selected text to the clipboard.
+- **Backup:** Export your settings to a file. Import the file on a different computer.
 
-### From Source
+## How to start
 
-1. Clone this repository:
-   ```bash
-   git clone <repository-url>
-   cd swift-selection-search
-   ```
+1. Add the extension to Chrome from the Chrome Web Store.
+2. Pin the extension icon to the toolbar.
+3. Select text on a web page.
+4. Click a search engine icon.
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+To change your engines and groups, click the extension icon. The options page opens.
 
-3. Build the extension:
-   ```bash
-   npm run build
-   ```
+## How to add a search engine
 
-4. Load in your browser:
-   - **Chrome/Edge**: Open `chrome://extensions/`, enable "Developer mode", click "Load unpacked", and select the `dist/` folder
-   - **Firefox**: Open `about:debugging`, click "This Firefox", click "Load Temporary Add-on", and select `manifest.json` from the `dist/` folder
+1. Do a search on the website that you want to add.
+2. Copy the URL of the results page.
+3. In the URL, replace your search words with `%s`.
+   Example: `https://www.youtube.com/results?search_query=%s`
+4. On the options page, click **+ Engine** in a group.
+5. Type a name and paste the URL.
+6. Click **Save Settings**.
 
-## Development
+## Problems
 
-- `npm run dev` - Start the development server with hot reload
-- `npm run build` - Build the extension for production
-- `npm run test` - Run tests (currently not implemented)
+- **An icon does not show.** An ad blocker can block some icons. Try a different icon URL, or remove the icon URL. The extension then uses the default icon of the website.
+- **The bar does not show on a page.** Chrome does not let extensions run on some pages, for example the Chrome Web Store and `chrome://` pages.
+- **A different problem.** [Open an issue](https://github.com/NurvX/SwiftSelectionSearch/issues/new/choose).
 
-## Project Structure
+## Privacy
 
-- `src/` - Source TypeScript files
-  - `content.ts` - Content script for text selection handling
-  - `background.ts` - Background service worker
-  - `options.ts` - Options page logic
-  - `types.ts` - TypeScript type definitions
-- `dist/` - Built extension files (generated)
-- `manifest.json` - Extension manifest
-- `vite.config.ts` - Vite build configuration
+The extension does not collect data. Read the [Privacy Policy](Privacy.md).
 
-## Contributing
+## Support the developer
 
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature-name`
-3. Make your changes and commit: `git commit -am 'Add feature'`
-4. Push to the branch: `git push origin feature-name`
-5. Submit a pull request
-
-## Privacy Policy
-
-See [PRIVACY.md](PRIVACY.md) for our privacy policy.
-
-## License
-
-This project is licensed under the ISC License - see the package.json file for details.
-
-## Changelog
-
-See [changelog.md](changelog.md) for version history and updates.
+[Buy me a coffee](https://www.buymeacoffee.com/NurvX)

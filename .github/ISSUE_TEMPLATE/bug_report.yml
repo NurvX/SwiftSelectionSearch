@@ -1,0 +1,33 @@
+name: Bug report
+description: Tell us about a problem with the extension.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is the problem?
+      description: Tell us what you did and what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Web page
+      description: The URL of the page where the problem occurs. Do not include private data.
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      description: Find the version on the chrome://extensions page.
+      placeholder: "1.4.1"
+  - type: input
+    id: chrome
+    attributes:
+      label: Chrome version and operating system
+      placeholder: "Chrome 142, macOS 15"
